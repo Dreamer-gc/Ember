@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ember logo">
+  <rect width="64" height="64" fill="#ff4b25"/>
+  <rect x="30" y="30" width="4" height="4" fill="#050505" transform="rotate(45 32 32) scale(2.6)"/>
+  <path d="M22 46V18h20v5H28v6h12v5H28v7h14v5H22z" fill="#050505"/>
+</svg>
